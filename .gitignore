@@ -1,5 +1,6 @@
 .anchor
-.cargo
+.cargo/*
+!.cargo/config.toml
 .vercel
 .DS_Store
 .vscode
