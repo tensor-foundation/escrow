@@ -6,7 +6,7 @@ import { getCargo, getProgramFolders } from "./utils.mjs";
 const binaryInstallDir = path.join(__dirname, "..", ".cargo");
 
 // Ensure the binary install directory exists
-await $`mkdir -p ${binaryInstallDir}`.quiet();
+await $({ quiet: true })`mkdir -p ${binaryInstallDir}`;
 
 for (const folder of getProgramFolders()) {
   try {
@@ -14,7 +14,7 @@ for (const folder of getProgramFolders()) {
     const programDir = path.join(__dirname, "..", folder);
 
     // Ensure the program directory exists
-    await $`mkdir -p ${programDir}`.quiet();
+    await $({ quiet: true })`mkdir -p ${programDir}`;
 
     console.log(`Generating IDL for ${folder}...`);
 

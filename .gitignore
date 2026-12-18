@@ -1,11 +1,13 @@
 .anchor
-.cargo
+.cargo/*
+!.cargo/config.toml
 .vercel
 .DS_Store
 .vscode
 **/.DS_Store
 **/target
 **/*.rs.bk
+**/*.tsbuildinfo
 **/package-lock.json
 dist
 docs
