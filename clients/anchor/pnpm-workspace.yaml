@@ -8,3 +8,12 @@ allowBuilds:
   fsevents: false
   keccak: false
   utf-8-validate: false
+
+# The packages named in these lines ask for versions with known vulnerabilities.
+# Remove a line once its package no longer does.
+overrides:
+  axios@<0.34.0: ^0.34.0 # @tensor-hq/tensor-common
+  glob@<14.0.6: ^14.0.6 # mocha
+  jayson@<5: ^5.1.0 # @solana/web3.js (jayson 4 needs old versions of uuid and stream-json)
+  serialize-javascript@<7.1.3: ^7.1.3 # mocha
+  toml@<5.0.1: ^5.0.1 # @coral-xyz/anchor
